@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexora-analytics"
+version = "0.1.0"
+description = "Customer Analytics, Experimentation and Predictive Intelligence Platform"
+requires-python = ">=3.10,<3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
