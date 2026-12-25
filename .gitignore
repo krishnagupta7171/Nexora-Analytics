@@ -1,8 +1,41 @@
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python virtual environments
 .venv/
+venv/
+env/
+
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
 .pytest_cache/
 *.egg-info/
+
+# Build artifacts
 build/
 dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets - do not upload to GitHub
+data/raw/
+
+# Local database and temporary files
+*.db
+*.sqlite
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Generated processed datasets
+data/processed/

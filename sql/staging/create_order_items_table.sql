@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS staging_order_items (order_id VARCHAR(50) NOT NULL,order_item_id INTEGER NOT NULL,product_id VARCHAR(50) NOT NULL,seller_id VARCHAR(50) NOT NULL,
+    shipping_limit_date TIMESTAMP,price DOUBLE PRECISION NOT NULL,freight_value DOUBLE PRECISION NOT NULL,PRIMARY KEY (order_id, order_item_id));

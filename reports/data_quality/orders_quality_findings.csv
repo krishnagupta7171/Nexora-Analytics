@@ -1,0 +1,7 @@
+issue,affected_records,severity
+Missing approval timestamps in delivered orders,14,High
+Missing carrier timestamps in delivered orders,2,High
+Missing delivery timestamps in delivered orders,8,High
+Approval timestamp after carrier handover,1350,High
+Carrier timestamp before purchase,165,High
+Carrier timestamp after customer delivery,23,High

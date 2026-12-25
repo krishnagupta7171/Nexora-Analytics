@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
@@ -7,6 +8,20 @@ name = "nexora-analytics"
 version = "0.1.0"
 description = "Customer Analytics, Experimentation and Predictive Intelligence Platform"
 requires-python = ">=3.10,<3.11"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "psycopg[binary]>=3.1",
+    "sqlalchemy>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ipykernel>=6.0",
+    "matplotlib>=3.7",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

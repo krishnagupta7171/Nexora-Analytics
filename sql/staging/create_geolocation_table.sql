@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS staging_geolocation (geolocation_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,geolocation_zip_code_prefix INTEGER NOT NULL,
+    geolocation_lat DOUBLE PRECISION NOT NULL,geolocation_lng DOUBLE PRECISION NOT NULL,geolocation_city VARCHAR(100) NOT NULL,geolocation_state VARCHAR(10) NOT NULL);

@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS staging_payments (order_id VARCHAR(50) NOT NULL,payment_sequential INTEGER NOT NULL,payment_type VARCHAR(30) NOT NULL,
+    payment_installments INTEGER NOT NULL,payment_value DOUBLE PRECISION NOT NULL,PRIMARY KEY (order_id, payment_sequential));
